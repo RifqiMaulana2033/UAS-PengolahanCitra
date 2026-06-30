@@ -4,9 +4,8 @@
 2. Install library:
 `pip install -r requirements.txt`
 3. Jalankan:
-python main.py
+python app.py
 
 Program akan:
 - Memproses semua gambar JPG pada folder dataset
-- Menyimpan hasil ke folder output
-- Menampilkan preview hasil gambar terakhir
+- Menampilkan preview hasil gambar
