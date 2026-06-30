@@ -2,7 +2,7 @@
 
 1. Salin semua gambar apel ke folder dataset.
 2. Install library:
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 3. Jalankan:
 python main.py
 
